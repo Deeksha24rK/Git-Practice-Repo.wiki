@@ -25,3 +25,9 @@ There are 4 main locations:
 2. Staging Area - It is a temporary holding spot for changes before committing.
 3. Local Repository - Store committed changes locally.
 4. Remote Repository - A server like Github for sharing and backing up code.
+
+![Github-workflow](https://github.com/Deeksha24rK/Git-Practice-Repo/assets/118977310/7020290b-6f7d-42f2-a6f1-6d2b1e69c1cf)
+
+## What is Github?
+
+**Website that allows developers to store and manage their code using Git**. ( Upload code in the form of Folder - Repository )
