@@ -1,5 +1,5 @@
 Check if Git is installed
 
-```git --version```
+````git --version````
 
 # Git Commands
