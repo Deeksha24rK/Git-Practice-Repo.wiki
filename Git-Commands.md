@@ -72,6 +72,30 @@ Click on the `New` button , and create a repository. Give it a name, add descrip
 
 Additionally, `git status` shows the state of the working directory, staging area, and the history information.
 
+# Get started by creating a new file or uploading an existing file to GitHub
+
+1. Create a new Project / files locally
+
+- Make it git repository
+
+`git init`
+
+`git add .`
+
+`git commit -m "first commit"`
+
+`git branch -M main`
+
+2. Create an empty repo in github
+
+`git remote add origin [url]`
+
+- Check remote repository connected to this repo
+
+`git remote -v`
+
+`git push -u origin main`
+
 
 Git Branch Commands
 Default Branch - Main
