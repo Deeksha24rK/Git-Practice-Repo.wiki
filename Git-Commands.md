@@ -96,8 +96,12 @@ The git branch -M command in Git is used to rename the current branch
 
 `git remote -v`
 
-`git push -u origin main`
+Change Remote URL:
+Since you cloned the project from another repository, it already has a remote URL pointing to that repository. You need to change it to your repository's URL. You can do this using the following command:
 
+`git remote set-url origin <your_repository_url>`
+
+`git push -u origin main`
 
 Git Branch Commands
 Default Branch - Main
