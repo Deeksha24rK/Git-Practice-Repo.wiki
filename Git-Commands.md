@@ -84,6 +84,8 @@ Additionally, `git status` shows the state of the working directory, staging are
 
 `git commit -m "first commit"`
 
+The git branch -M command in Git is used to rename the current branch
+
 `git branch -M main`
 
 2. Create an empty repo in github
